@@ -1,19 +1,19 @@
 dgl==2.1.0
 networkx==3.1
 numpy==1.24.3
-# ray==2.56.0 requires packaging>=24.2; the original pin (23.1) conflicts with it.
+# ray==2.57.0 requires packaging>=24.2; the original pin (23.1) conflicts with it.
 packaging==24.2
 pandas==2.0.2
 # ray.tune's OptunaSearch and checkpointing require optuna/pyarrow/pydantic,
 # but they were never declared here; without them `import main` fails.
 optuna==3.6.1
-# ray==2.56.0's ray.data module requires pyarrow>=17.0.0.
+# ray==2.57.0's ray.data module requires pyarrow>=17.0.0.
 pyarrow==23.0.1
 pydantic==2.9.2
 # dgl==2.1.0 needs the legacy torchdata.datapipes module, removed in
 # torchdata>=0.9; pin to the last release that still ships it.
 torchdata==0.7.1
-ray==2.56.0
+ray==2.57.0
 scipy==1.10.1
 tabulate==0.9.0
 tqdm==4.66.3
